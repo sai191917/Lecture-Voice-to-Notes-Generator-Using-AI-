@@ -3,4 +3,5 @@ openai-whisper
 torch
 ffmpeg-python
 numpy
+openai
 
