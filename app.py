@@ -23,10 +23,6 @@ def generate_ai_content(text, mode):
         "Flashcards": f"Create flashcards (Q&A format) from this lecture:\n{text}"
     }
 
-
-
-    return response.choices[0].message.content
-
 if audio_file:
     with tempfile.NamedTemporaryFile(delete=False) as temp_audio:
         temp_audio.write(audio_file.read())
@@ -52,6 +48,7 @@ if audio_file:
         st.write(output)
 
     os.remove(temp_audio_path)
+
 
 
 
