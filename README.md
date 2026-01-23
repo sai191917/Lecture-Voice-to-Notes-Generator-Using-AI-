@@ -1,1 +1,0 @@
-# Lecture-Voice-to-Notes-Generator-Using-AI-
