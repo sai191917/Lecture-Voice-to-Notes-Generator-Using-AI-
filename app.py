@@ -9,7 +9,6 @@ def load_model():
     return whisper.load_model("base")
 
 model = load_model()
-openai.api_key = os.getenv("OPENAI_API_KEY")
 
 st.title("🎧 Lecture Voice-to-Notes Generator")
 
@@ -53,5 +52,6 @@ if audio_file:
         st.write(output)
 
     os.remove(temp_audio_path)
+
 
 
