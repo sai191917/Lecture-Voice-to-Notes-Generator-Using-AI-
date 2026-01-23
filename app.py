@@ -1,6 +1,5 @@
 import streamlit as st
 import whisper
-import openai
 import tempfile
 import os
 
@@ -25,10 +24,7 @@ def generate_ai_content(text, mode):
         "Flashcards": f"Create flashcards (Q&A format) from this lecture:\n{text}"
     }
 
-    response = openai.ChatCompletion.create(
-        model="gpt-3.5-turbo",
-        messages=[{"role": "user", "content": prompt_map[mode]}]
-    )
+
 
     return response.choices[0].message.content
 
@@ -57,4 +53,5 @@ if audio_file:
         st.write(output)
 
     os.remove(temp_audio_path)
+
 
